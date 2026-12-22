@@ -1,0 +1,8 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 32rem; margin: 0 auto; padding: 1rem; color: #1b1b1b; background: #fff; }
+label { display: block; margin: .5rem 0; }
+input, button { font: inherit; min-height: 44px; padding: .4rem .7rem; }
+input { display: block; width: 100%; box-sizing: border-box; }
+button { margin: .3rem .3rem .3rem 0; border: 1px solid #0f5132; border-radius: .4rem; background: transparent; color: inherit; }
+:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
