@@ -1,0 +1,11 @@
+name = "receipt-to-truth-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "http://127.0.0.1:8080"
+
+# Optional: durable idempotency across instances.
+# [[kv_namespaces]]
+# binding = "IDEMPOTENCY_KV"
+# id = "<your-namespace-id>"

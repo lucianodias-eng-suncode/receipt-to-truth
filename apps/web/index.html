@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f5132">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' http://127.0.0.1:8787; base-uri 'none'; form-action 'none'">
+<title>Receipt to Truth</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+<h1 data-i18n="title">Receipt to Truth</h1>
+<p data-i18n="intro">Your receipts stay on this device and are confirmed by the API when a connection is available.</p>
+<form id="form">
+<label><span data-i18n="merchant">Store</span> <input name="merchant" maxlength="120" required autocomplete="off"></label>
+<label><span data-i18n="total">Total</span> <input name="total" inputmode="decimal" required></label>
+<label><span data-i18n="currency">Currency</span> <input name="currency" maxlength="3" value="BRL" required></label>
+<button type="submit" data-i18n="add">Add receipt</button>
+</form>
+<p id="status" role="status"></p>
+<ul id="list" aria-live="polite"></ul>
+<button type="button" id="retry-queue-btn" data-i18n="retry">Retry queue</button>
+<button type="button" id="export" data-i18n="export">Export backup (JSON)</button>
+</main>
+<footer>© <span id="year">2026</span> SUN CODE .dev Solutions</footer>
+</body>
+</html>
