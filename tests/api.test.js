@@ -67,7 +67,9 @@ test('local servers serve every cached file', async () => {
   const base = `http://127.0.0.1:${app.address().port}/`;
   try {
     const sw = readFileSync(new URL('../apps/web/sw.js', import.meta.url), 'utf8');
-    for (const file of JSON.parse(sw.match(/const FILES = (\[.*?\]);/)[1].replaceAll("'", '"'))) assert.equal((await fetch(new URL(file, base))).status, 200, file);
+    const files = ['./', 'index.html', 'styles.css', 'app.js', 'i18n.js', 'queue.js', 'config.js', 'manifest.webmanifest', 'assets/icon.svg'];
+    assert.deepEqual(JSON.parse(sw.match(/const FILES = (\[.*?\]);/)[1].replaceAll("'", '"')), files, 'sw.js cache list changed');
+    for (const file of files) assert.equal((await fetch(new URL(file, base))).status, 200, file);
     assert.equal((await fetch(`${base}../package.json`)).status, 404);
     assert.equal((await fetch(`http://127.0.0.1:${back.address().port}/health`)).status, 200);
   } finally {
