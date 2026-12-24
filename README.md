@@ -1,10 +1,12 @@
 # Receipt to Truth
 
+**Documents, English · Português · Français:** [Project brief](receipt-to-truth-dec-2026.pdf) · [User manual](docs/receipt-to-truth-manual-dec-2026.pdf) · [Quick guide](docs/receipt-to-truth-quick-guide-dec-2026.pdf)
+
 **An offline-first receipt ledger PWA with an idempotent Cloudflare Worker API.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/receipt-to-truth/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/receipt-to-truth/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/receipt-to-truth/releases/latest/download/receipt-to-truth.zip) · **[User guide](docs/USER-GUIDE.md)** · [Repository brief (PDF)](receipt-to-truth-dec-2026.pdf)
+> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/receipt-to-truth/releases/latest/download/receipt-to-truth.zip) · **[User guide](docs/USER-GUIDE.md)**
 
 ## Overview
 
